@@ -1,5 +1,125 @@
 [
  {
+  "title": "Bulletin d'actualité CERTFR-2026-ACT-049 (23 novembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-049/",
+  "date": "2026-11-23",
+  "summary": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le…",
+  "source": "CERT-FR",
+  "theme": "cyber"
+ },
+ {
+  "title": "Multiples vulnérabilités dans SPIP (23 novembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1599/",
+  "date": "2026-11-23",
+  "summary": "De multiples vulnérabilités ont été découvertes dans SPIP. Elles permettent à un attaquant de provoquer une injection de code indirecte à distance (XSS) et une injection de requêtes illégitimes par rebond (CSRF).",
+  "source": "CERT-FR",
+  "theme": "cyber"
+ },
+ {
+  "title": "Multiples vulnérabilités dans MongoDB (23 novembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1606/",
+  "date": "2026-11-23",
+  "summary": "De multiples vulnérabilités ont été découvertes dans MongoDB. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire, une atteinte à la confidentialité des données et une…",
+  "source": "CERT-FR",
+  "theme": "cyber"
+ },
+ {
+  "title": "Cyberattaque : la Banque Delubac & Cie déjoue une tentative de fraude mais subit une fuite de données",
+  "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaque-la-banque-delubac-cie-dejoue-une-tentative-de-fraude-mais-subit-une-fuite-de-donnees",
+  "date": "2026-11-23",
+  "summary": "La Banque Delubac & Cie a été victime d'une intrusion dans ses systèmes d'information, détectée le vendredi 20 novembre. Selon l'établissement ardéchois, les attaquants ont tenté de réaliser des opérations financières…",
+  "source": "Le Monde Informatique",
+  "theme": "cyber"
+ },
+ {
+  "title": "Courtiers en or piratés, dix personnes mises en examen",
+  "url": "https://www.zataz.com/courtiers-en-or-pirates-dix-personnes-mises-en-examen/",
+  "date": "2026-11-23",
+  "summary": "Trois courtiers en métaux précieux piratés, des clients ciblés par de faux policiers et dix personnes mises en examen.",
+  "source": "ZATAZ",
+  "theme": "cyber"
+ },
+ {
+  "title": "L’aquaponey, un drôle de cadeau de Noël qui fait réfléchir !",
+  "url": "https://www.zataz.com/laquaponey-un-drole-de-cadeau-de-noel-qui-fait-reflechir/",
+  "date": "2026-11-23",
+  "summary": "Un poney sous le sapin pour comprendre comment les algorithmes et l’IA donnent du crédit aux fausses informations.",
+  "source": "ZATAZ",
+  "theme": "cyber"
+ },
+ {
+  "title": "Cyberespionnage en Bulgarie, 62 millions de pages volées",
+  "url": "https://www.zataz.com/cyberespionnage-en-bulgarie-62-millions-de-pages-volees/",
+  "date": "2026-11-23",
+  "summary": "La Bulgarie révèle cinq ans de cyberespionnage et le vol d’au moins 62 millions de pages.",
+  "source": "ZATAZ",
+  "theme": "cyber"
+ },
+ {
+  "title": "Windows Admin Center vMode : la migration de VMware ESXi vers Hyper-V arrive en préversion privée",
+  "url": "https://www.it-connect.fr/windows-admin-center-vmode-vm-conversion-vmware-hyper-v/",
+  "date": "2026-11-23",
+  "summary": "Microsoft intègre VM Conversion à Windows Admin Center vMode pour migrer des VM VMware ESXi vers Hyper-V. Une préversion privée qui change l'architecture.",
+  "source": "IT-Connect",
+  "theme": "admin"
+ },
+ {
+  "title": "Microsoft Edge : avec le Lockdown Mode, Microsoft veut bloquer les attaques",
+  "url": "https://www.it-connect.fr/edge-lockdown-mode-webgl-webgpu/",
+  "date": "2026-11-23",
+  "summary": "Microsoft teste dans Edge Canary un Lockdown Mode qui bloque WebGL et WebGPU pour contrer les attaques ciblées. Voici ce qu'il faut savoir sur ce mode.",
+  "source": "IT-Connect",
+  "theme": "admin"
+ },
+ {
+  "title": "Black Friday GEEKOM : notre sélection d’offres sur les mini-PC, jusqu’à 30 % de réduction",
+  "url": "https://www.it-connect.fr/black-friday-geekom-notre-selection-doffres-sur-les-mini-pc-jusqua-30-de-reduction/",
+  "date": "2026-11-23",
+  "summary": "GEEKOM profite du Black Friday 2026 pour proposer des offres sur sa gamme de mini PC, des modèles du quotidien jusqu'aux machines les plus performantes.",
+  "source": "IT-Connect",
+  "theme": "admin"
+ },
+ {
+  "title": "Supply Chain IA : les fuites de secrets dans les infrastructures d’inférence",
+  "url": "https://www.lemagit.fr/actualites/366655292/Supply-Chain-IA-les-fuites-de-secrets-dans-les-infrastructures-dinference",
+  "date": "2026-11-23",
+  "summary": "L’analyse de la chaîne logistique de l’inférence IA révèle des failles structurelles et des compromissions de fournisseurs exposant les données clients. Une expérimentation de plusieurs mois en dresse une cartographie.",
+  "source": "LeMagIT",
+  "theme": "admin"
+ },
+ {
+  "title": "Ransomware : les frameworks offensifs agentiques sont entrés dans la danse",
+  "url": "https://www.lemagit.fr/actualites/366655137/Ransomware-les-frameworks-offensifs-agentiques-sont-entres-dans-la-danse",
+  "date": "2026-11-23",
+  "summary": "Les cybercriminels ne se contentent plus d’un usage superficiel des modèles d’IA générative : ils ont commencé à s’appuyer sur des frameworks offensifs agentiques tels qu’Artex.",
+  "source": "LeMagIT",
+  "theme": "admin"
+ },
+ {
+  "title": "DBaaS : Microsoft repeint HorizonDB aux couleurs de l’IA agentique",
+  "url": "https://www.lemagit.fr/actualites/366655115/DBaaS-Microsoft-repeint-HorizonDB-aux-couleurs-de-lIA-agentique",
+  "date": "2026-11-20",
+  "summary": "Microsoft profite de la disponibilité d’HorizonDB pour adapter sa distribution managée de PostgreSQL à l’IA agentique, et plus particulièrement aux usages analytiques. Selon les analystes, la DBaaS pensée pour…",
+  "source": "LeMagIT",
+  "theme": "admin"
+ },
+ {
+  "title": "Présidentielle 2027 : Numeum propose cinq mesures pour renforcer la souveraineté numérique française",
+  "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/presidentielle-2027-numeum-propose-cinq-mesures-pour-renforcer-la-souverainete-numerique-francaise",
+  "date": "2026-11-19",
+  "summary": "À l’approche de l’élection présidentielle de 2027, Numeum présente cinq propositions pour faire de la France et de l’Europe une puissance industrielle numérique. Le syndicat professionnel appelle notamment à porter les…",
+  "source": "Le Monde Informatique",
+  "theme": "cyber"
+ },
+ {
+  "title": "Cursor : une clé volée chez Fireworks AI à l’origine d’une cyberattaque",
+  "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cursor-une-cle-volee-chez-fireworks-ai-a-l-origine",
+  "date": "2026-11-16",
+  "summary": "Cursor a détaillé les circonstances de la cyberattaque ayant permis la diffusion d’une version malveillante de l’extension Claude Code sur sa marketplace. Dans un rapport publié le 13 novembre 2026, l’éditeur affirme…",
+  "source": "Le Monde Informatique",
+  "theme": "cyber"
+ },
+ {
   "title": "Bulletin d'actualité CERTFR-2026-ACT-048 (16 novembre 2026)",
   "url": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-048/",
   "date": "2026-11-16",
@@ -21,14 +141,6 @@
   "date": "2026-11-16",
   "summary": "De multiples vulnérabilités ont été découvertes dans Kerberos. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à…",
   "source": "CERT-FR",
-  "theme": "cyber"
- },
- {
-  "title": "Cursor : une clé volée chez Fireworks AI à l’origine d’une cyberattaque",
-  "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cursor-une-cle-volee-chez-fireworks-ai-a-l-origine",
-  "date": "2026-11-16",
-  "summary": "Cursor a détaillé les circonstances de la cyberattaque ayant permis la diffusion d’une version malveillante de l’extension Claude Code sur sa marketplace. Dans un rapport publié le 13 novembre 2026, l’éditeur affirme…",
-  "source": "Le Monde Informatique",
   "theme": "cyber"
  },
  {
@@ -365,118 +477,6 @@
   "date": "2026-10-24",
   "summary": "Chimeraz revendique des données annoncées comme volées aux partis politiques de Renaissance, LFI et du PCF.",
   "source": "ZATAZ",
-  "theme": "cyber"
- },
- {
-  "title": "DeepSeek banni des agences fédérales US",
-  "url": "https://www.zataz.com/deepseek-banni-des-agences-federales-civiles-americaines/",
-  "date": "2026-10-24",
-  "summary": "DeepSeek banni des agences fédérales civiles américaines : portée, calendrier et risques pour les données.",
-  "source": "ZATAZ",
-  "theme": "cyber"
- },
- {
-  "title": "Point Vision : des données de patients dérobées",
-  "url": "https://www.zataz.com/point-vision-des-donnees-de-patients-derobees/",
-  "date": "2026-10-24",
-  "summary": "Cyberattaque chez Point Vision : données de patients volées, exposition possible des motifs de rendez-vous.",
-  "source": "ZATAZ",
-  "theme": "cyber"
- },
- {
-  "title": "Multiples vulnérabilités dans les produits Red Hat (23 octobre 2026)",
-  "url": "https://www.cert.ssi.gouv.fr/avis/CERTFR-2026-AVI-1373/",
-  "date": "2026-10-23",
-  "summary": "De multiples vulnérabilités ont été découvertes dans les produits Red Hat. Certaines d'entre elles permettent à un attaquant de provoquer un contournement de la politique de sécurité, un déni de service et un problème…",
-  "source": "CERT-FR",
-  "theme": "cyber"
- },
- {
-  "title": "Multiples vulnérabilités dans les produits HPE Aruba Networking (23 octobre 2026)",
-  "url": "https://www.cert.ssi.gouv.fr/avis/CERTFR-2026-AVI-1369/",
-  "date": "2026-10-23",
-  "summary": "De multiples vulnérabilités ont été découvertes dans les produits HPE Aruba Networking. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de…",
-  "source": "CERT-FR",
-  "theme": "cyber"
- },
- {
-  "title": "Vulnérabilité dans Mattermost Server (23 octobre 2026)",
-  "url": "https://www.cert.ssi.gouv.fr/avis/CERTFR-2026-AVI-1368/",
-  "date": "2026-10-23",
-  "summary": "Une vulnérabilité a été découverte dans Mattermost Server. Elle permet à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
-  "source": "CERT-FR",
-  "theme": "cyber"
- },
- {
-  "title": "GitLab corrige une faille critique vieille de douze ans",
-  "url": "https://www.lemondeinformatique.fr/actualites/lire-gitlab-corrige-une-faille-critique-vieille-de-douze-ans-100870.html",
-  "date": "2026-10-23",
-  "summary": "Douze ans de versions concernées et un niveau de gravité maximal. Le 21 octobre, GitLab a publié des correctifs de sécurité (...)",
-  "source": "Le Monde Informatique",
-  "theme": "cyber"
- },
- {
-  "title": "Meta condamné à verser 25 Md$ pour avoir trompé ses utilisateurs sur la confidentialité",
-  "url": "https://www.lemondeinformatique.fr/actualites/lire-meta-condamne-a-verser-25-md$-pour-avoir-trompe-ses-utilisateurs-sur-la-confidentialite-100868.html",
-  "date": "2026-10-23",
-  "summary": "Meta fait face à une sanction financière exceptionnelle aux États-Unis. Le 21 octobre 2026, un juge du Nouveau-Mexique a ordonné (...)",
-  "source": "Le Monde Informatique",
-  "theme": "cyber"
- },
- {
-  "title": "Frigos de supermarchés piratés : l'Anssi pointe des failles de sécurité élémentaires",
-  "url": "https://www.lemondeinformatique.fr/actualites/lire-frigos-de-supermarches-pirates-l-anssi-pointe-des-failles-de-securite-elementaires-100864.html",
-  "date": "2026-10-22",
-  "summary": "Dix jours après la cyberattaque qui a touché les chambres froides de centaines de supermarchés français, l’Anssi (...)",
-  "source": "Le Monde Informatique",
-  "theme": "cyber"
- },
- {
-  "title": "Körber s'appuie sur les SBOM pour unifier la sécurité de ses logiciels",
-  "url": "https://www.lemondeinformatique.fr/actualites/lire-kurber-s-appuie-sur-les-sbom-pour-unifier-la-securite-de-ses-logiciels-100863.html",
-  "date": "2026-10-22",
-  "summary": "Lors de la conférence swampUP 2026 de JFrog, organisée du 20 au 22 octobre à Barcelone, les responsables sécurité de (...)",
-  "source": "Le Monde Informatique",
-  "theme": "cyber"
- },
- {
-  "title": "GitLab corrige la CVE-2026-110264, une faille critique qui touche toutes les versions depuis 2014",
-  "url": "https://www.it-connect.fr/gitlab-cve-2026-110264-faille-critique-regex-onigmo/",
-  "date": "2026-10-22",
-  "summary": "GitLab a corrigé la CVE-2026-110264, une faille critique exploitable sans authentification qui touche toutes les versions depuis la 7.0, sortie en 2014.",
-  "source": "IT-Connect",
-  "theme": "admin"
- },
- {
-  "title": "FortiGate, FortiManager : Fortinet vous demande de patcher tout de suite, mais sans dire ce qu’il corrige",
-  "url": "https://www.it-connect.fr/fortinet-correctifs-urgence-failles-ia-fortios-fortimanager-octobre-2026/",
-  "date": "2026-10-22",
-  "summary": "Fortinet a publié le 22 octobre des correctifs urgents pour FortiOS, FortiManager et FortiAnalyzer, contre des failles critiques détectées grâce à l'IA.",
-  "source": "IT-Connect",
-  "theme": "admin"
- },
- {
-  "title": "eMudhra : des clés privées triviales forcent Mozilla, Google, Apple et Microsoft à bloquer 8 certificats",
-  "url": "https://www.it-connect.fr/emudhra-certificats-intermediaires-cles-privees-compromises/",
-  "date": "2026-10-22",
-  "summary": "Huit certificats intermédiaires d’eMudhra reposaient sur des clés privées devinables en quelques secondes. Mozilla, Google, Apple et Microsoft les bloquent.",
-  "source": "IT-Connect",
-  "theme": "admin"
- },
- {
-  "title": "SAP et l’IA : l’éditeur et ses clients n’ont pas encore trouvé la formule idéale",
-  "url": "https://www.lemagit.fr/actualites/366652555/SAP-et-lIA-lediteur-et-ses-clients-nont-pas-encore-trouve-la-formule-ideale",
-  "date": "2026-10-22",
-  "summary": "Les utilisateurs francophones de SAP semblent peu nombreux à se lancer dans les projets d’IA au sein de leur ERP. Il faut dire qu’ils font preuve d’une méconnaissance de son offre et l’éditeur sait qu’il doit adapter…",
-  "source": "LeMagIT",
-  "theme": "admin"
- },
- {
-  "title": "Multiples vulnérabilités dans les produits Mozilla (21 octobre 2026)",
-  "url": "https://www.cert.ssi.gouv.fr/avis/CERTFR-2026-AVI-1346/",
-  "date": "2026-10-21",
-  "summary": "De multiples vulnérabilités ont été découvertes dans les produits Mozilla. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire, une atteinte à la confidentialité des données…",
-  "source": "CERT-FR",
   "theme": "cyber"
  }
 ]
