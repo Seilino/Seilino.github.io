@@ -1,5 +1,125 @@
 [
  {
+  "title": "Bulletin d'actualité CERTFR-2026-ACT-050 (30 novembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-050/",
+  "date": "2026-11-30",
+  "summary": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le…",
+  "source": "CERT-FR",
+  "theme": "cyber"
+ },
+ {
+  "title": "Multiples vulnérabilités dans Apache Struts (30 novembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1645/",
+  "date": "2026-11-30",
+  "summary": "De multiples vulnérabilités ont été découvertes dans Apache Struts. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des…",
+  "source": "CERT-FR",
+  "theme": "cyber"
+ },
+ {
+  "title": "Vulnérabilité dans les produits HPE Aruba Networking (30 novembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1643/",
+  "date": "2026-11-30",
+  "summary": "Une vulnérabilité a été découverte dans les produits HPE Aruba Networking. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance et un déni de service à distance.",
+  "source": "CERT-FR",
+  "theme": "cyber"
+ },
+ {
+  "title": "Meta simplifie le signalement de contenus illégaux pour échapper à une sanction européenne",
+  "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/meta-simplifie-le-signalement-de-contenus-illegaux-pour-echapper-a-une-sanction-europeenne",
+  "date": "2026-11-30",
+  "summary": "Facebook et Instagram vont réduire à deux clics l'accès aux outils de signalement de contenus illicites dans l'Union européenne. Meta s'engage également à améliorer les recours contre les décisions de modération, après…",
+  "source": "Le Monde Informatique",
+  "theme": "cyber"
+ },
+ {
+  "title": "pCloud Pass victime d'une cyberattaque, des données utilisateurs exposées",
+  "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/pcloud-pass-victime-d-une-cyberattaque-des-donnees-utilisateurs-exposees",
+  "date": "2026-11-30",
+  "summary": "L'éditeur suisse pCloud a confirmé une intrusion visant son gestionnaire de mots de passe, après des alertes de connexions inhabituelles reçues par plusieurs utilisateurs. Si les adresses e-mail ont été exposées,…",
+  "source": "Le Monde Informatique",
+  "theme": "cyber"
+ },
+ {
+  "title": "Cyberattaque au CHU de Bordeaux : 30 Go de données volés",
+  "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaque-au-chu-de-bordeaux-30-go-de-donnees-voles",
+  "date": "2026-11-30",
+  "summary": "Le CHU de Bordeaux a été victime d'une intrusion informatique détectée le 23 novembre. Selon les premières investigations, près de 30 Go de données ont été consultés et exfiltrés, dont une partie provient du dossier…",
+  "source": "Le Monde Informatique",
+  "theme": "cyber"
+ },
+ {
+  "title": "Identité numérique : l’atelier ZATAZ avec 3 600 élèves",
+  "url": "https://www.zataz.com/identite-numerique-latelier-zataz-avec-3-600-eleves/",
+  "date": "2026-11-30",
+  "summary": "Un cadeau dans un jeu vidéo, une vidéo virale, un compte piraté. Avec plus de 3 600 élèves, ZATAZ a travaillé sur les décisions qui changent la suite. Du 14 septembre au 27 novembre 2026, j’ai rencontré un peu plus de 3…",
+  "source": "ZATAZ",
+  "theme": "cyber"
+ },
+ {
+  "title": "Purgatorius : une application open source pour faire le ménage dans votre boîte Gmail",
+  "url": "https://www.it-connect.fr/purgatorius-nettoyer-gmail-open-source/",
+  "date": "2026-11-30",
+  "summary": "Purgatorius, une application open source gratuite, affiche votre boîte Gmail en carte interactive pour repérer et supprimer ce qui occupe le plus de place.",
+  "source": "IT-Connect",
+  "theme": "admin"
+ },
+ {
+  "title": "Roc 0.1.0 : après huit ans de développement, ce langage fonctionnel sort sa première version",
+  "url": "https://www.it-connect.fr/roc-0-1-0-langage-fonctionnel-premiere-version/",
+  "date": "2026-11-30",
+  "summary": "Après huit ans de développement, le langage fonctionnel Roc sort sa version 0.1.0, avec un compilateur réécrit en Zig. Voici ce qu'il faut savoir.",
+  "source": "IT-Connect",
+  "theme": "admin"
+ },
+ {
+  "title": "nvdriver : ce pilote NVIDIA open source pour Linux promet de lever les bridages logiciels",
+  "url": "https://www.it-connect.fr/nvdriver-pilote-nvidia-linux-rust-ia/",
+  "date": "2026-11-30",
+  "summary": "nvdriver, un pilote noyau Linux open source pour GPU NVIDIA réécrit en Rust avec l'IA, et il promet de lever les bridages logiciels imposés par NVIDIA.",
+  "source": "IT-Connect",
+  "theme": "admin"
+ },
+ {
+  "title": "Quand la cyberattaque commence dans les systèmes industriels",
+  "url": "https://www.lemagit.fr/actualites/366655567/Quand-la-cyberattaque-commence-dans-les-systemes-industriels",
+  "date": "2026-11-30",
+  "summary": "Un cybercriminel associé à l'enseigne de ransomware Booba Project a commencé par s'infiltrer dans le réseau de contrôle de l'eau d'une ville, avant de remonter à ses systèmes d'information.",
+  "source": "LeMagIT",
+  "theme": "admin"
+ },
+ {
+  "title": "Content Supply Chain : ce que l’IA agentique promet de changer",
+  "url": "https://www.lemagit.fr/actualites/366655468/Content-Supply-Chain-ce-que-lIA-agentique-promet-de-changer",
+  "date": "2026-11-30",
+  "summary": "De la planification à la mesure, les éditeurs veulent confier à des agents une partie de la production marketing. Tour d’horizon, avant un déploiement qui n’en est qu’à ses débuts.",
+  "source": "LeMagIT",
+  "theme": "admin"
+ },
+ {
+  "title": "Comment Arquus prépare le déploiement de son ERP sur un cloud souverain",
+  "url": "https://www.lemagit.fr/actualites/366655582/Comment-Arquus-prepare-le-deploiement-de-son-ERP-sur-un-cloud-souverain",
+  "date": "2026-11-30",
+  "summary": "L’industriel de la défense ne pouvait pas attendre S3NS et Bleu pour lancer son projet d’ERP hébergé dans un environnement SecNumCloud. Il a retenu S/4HANA et OVHcloud, avec le soutien de Sopra Steria, entre autres. Le…",
+  "source": "LeMagIT",
+  "theme": "admin"
+ },
+ {
+  "title": "Skimming en Alsace, des cartes bancaires piégées à la pompe",
+  "url": "https://www.zataz.com/skimming-en-alsace-des-cartes-bancaires-piegees-a-la-pompe/",
+  "date": "2026-11-25",
+  "summary": "Skimming ? En Alsace, des retraits de 500 à 1 000 euros après un plein alertent les gendarmes. Comment réagir face à la fraude.",
+  "source": "ZATAZ",
+  "theme": "cyber"
+ },
+ {
+  "title": "Faux jeu Ducros sur TikTok, le piège du coffret de Noël",
+  "url": "https://www.zataz.com/faux-jeu-ducros-sur-tiktok-le-piege-du-coffret-de-noel/",
+  "date": "2026-11-25",
+  "summary": "ZATAZ retrace le faux jeu Ducros sur TikTok, du coffret d’épices de Noël au formulaire de carte bancaire.",
+  "source": "ZATAZ",
+  "theme": "cyber"
+ },
+ {
   "title": "Bulletin d'actualité CERTFR-2026-ACT-049 (23 novembre 2026)",
   "url": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-049/",
   "date": "2026-11-23",
@@ -358,125 +478,5 @@
   "summary": "Un chercheur a découvert dans Steam une faille RCE zero-click entre PC liés au même compte, et quatre élévations de privilèges SYSTEM sous Windows.",
   "source": "IT-Connect",
   "theme": "admin"
- },
- {
-  "title": "5G : les télécoms européens en passe de s’unir autour de l’architecture Sylva",
-  "url": "https://www.lemagit.fr/actualites/366653333/5G-les-telecoms-europeens-en-passe-de-sunir-autour-de-larchitecture-Sylva",
-  "date": "2026-11-02",
-  "summary": "Sylva, un framework Open source hébergé par la Linux Foundation Europe, vise à standardiser les infrastructures cloud qui pilotent les communications de la 5G. Les opérateurs considèrent qu’ils ont plus à gagner à se…",
-  "source": "LeMagIT",
-  "theme": "admin"
- },
- {
-  "title": "90 % du code de Claude est désormais écrit par Claude",
-  "url": "https://www.lemagit.fr/dessin/90-du-code-de-Claude-est-desormais-ecrit-par-Claude",
-  "date": "2026-11-02",
-  "summary": "Anthropic a publié son document S-1 en vue de son entrée en bourse. Le dossier révèle comment l’éditeur a optimisé son infrastructure et son ingénierie, pour devenir profitable en un temps record. Mais ses engagements…",
-  "source": "LeMagIT",
-  "theme": "admin"
- },
- {
-  "title": "Mistral AI ouvre à Orange Cyberdefense l'accès anticipé à une version spécialisée de Large 4",
-  "url": "https://www.lemondeinformatique.fr/actualites/lire-mistral-ai-ouvre-a-orange-cyberdefense-l-acces-anticipe-a-une-version-specialisee-de-large-4-100890.html",
-  "date": "2026-11-01",
-  "summary": "Alors que Mistral vient d’ouvrir les poids de son modèle Large 4, le fournisseur français s'associe à Orange Cyberdefense premier (...)",
-  "source": "Le Monde Informatique",
-  "theme": "cyber"
- },
- {
-  "title": "Multiples vulnérabilités dans les produits IBM (30 octobre 2026)",
-  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1433/",
-  "date": "2026-10-30",
-  "summary": "De multiples vulnérabilités ont été découvertes dans les produits IBM. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une…",
-  "source": "CERT-FR",
-  "theme": "cyber"
- },
- {
-  "title": "Multiples vulnérabilités dans les produits Apple (30 octobre 2026)",
-  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1421/",
-  "date": "2026-10-30",
-  "summary": "De multiples vulnérabilités ont été découvertes dans les produits Apple. Elles permettent à un attaquant de provoquer une atteinte à la confidentialité des données.",
-  "source": "CERT-FR",
-  "theme": "cyber"
- },
- {
-  "title": "Vulnérabilité dans Stormshield Management Center (30 octobre 2026)",
-  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1429/",
-  "date": "2026-10-30",
-  "summary": "Une vulnérabilité a été découverte dans Stormshield Management Center. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
-  "source": "CERT-FR",
-  "theme": "cyber"
- },
- {
-  "title": "Mistral AI ouvre les poids de son modèle Large 4",
-  "url": "https://www.lemondeinformatique.fr/actualites/lire-mistral-ai-ouvre-les-poids-de-son-modele-large-4-100889.html",
-  "date": "2026-10-30",
-  "summary": "Mistral AI poursuit le développement de son offre de modèles ouverts. L’entreprise annonce la mise à disposition sur Hugging (...)",
-  "source": "Le Monde Informatique",
-  "theme": "cyber"
- },
- {
-  "title": "Mistral ouvre les poids de Mistral Large 4 et se rapproche d’Orange Cyberdefense",
-  "url": "https://www.lemagit.fr/actualites/366653113/Mistral-ouvre-les-poids-de-Mistral-Large-4-et-se-rapproche-dOrange-Cyberdefense",
-  "date": "2026-10-30",
-  "summary": "Si l’ouverture des poids de Mistral Large 4 n’apprend pas grand-chose sur ses qualités et ses défauts, les tests revus et corrigés d’Artificial Analysis prouvent les dires du laboratoire français en matière d’IA…",
-  "source": "LeMagIT",
-  "theme": "admin"
- },
- {
-  "title": "Tailworm : 11 failles non corrigées dans Tailscale, dont un accès root via Tailscale SSH",
-  "url": "https://www.it-connect.fr/tailworm-failles-tailscale-ssh-root-non-corrigees/",
-  "date": "2026-10-26",
-  "summary": "Avec Tailworm, Erica Windisch a publié 11 failles non corrigées dans Tailscale et Headscale, dont un accès root via Tailscale SSH. Voici comment vous protéger.",
-  "source": "IT-Connect",
-  "theme": "admin"
- },
- {
-  "title": "Quad9 quitte la France : le DNS 9.9.9.9 sera coupé le 24 novembre 2026",
-  "url": "https://www.it-connect.fr/quad9-quitte-la-france-blocage-dns/",
-  "date": "2026-10-26",
-  "summary": "Vous utilisez le DNS 9.9.9.9 ? Le 24 novembre 2026, Quad9 cessera de servir la France plutôt que d'appliquer un blocage judiciaire. Voici ce que l'on sait.",
-  "source": "IT-Connect",
-  "theme": "admin"
- },
- {
-  "title": "Popcorn Time : un processus oublié menaçait des millions de PC (CVE-2026-30612)",
-  "url": "https://www.it-connect.fr/popcorn-time-updater-cve-2026-30612/",
-  "date": "2026-10-26",
-  "summary": "Un updater abandonné de Popcorn Time pouvait exécuter du code avec les droits SYSTEM. Eye Security l'a neutralisé à distance sur des millions de machines.",
-  "source": "IT-Connect",
-  "theme": "admin"
- },
- {
-  "title": "Le cloud Bleu est là",
-  "url": "https://www.lemagit.fr/dessin/Le-cloud-Bleu-est-la",
-  "date": "2026-10-26",
-  "summary": "La joint-venture cloud d’Orange et Capgemini a franchi une étape décisive. Ce cloud souverain, qui propose des technologies Microsoft, passe en disponibilité générale avec plusieurs dizaines de services. Ils devraient…",
-  "source": "LeMagIT",
-  "theme": "admin"
- },
- {
-  "title": "Salesforce acquiert Braze pour aiguiser Marketing Cloud",
-  "url": "https://www.lemagit.fr/actualites/366652717/Salesforce-acquiert-Braze-pour-aiguiser-Marketing-Cloud",
-  "date": "2026-10-26",
-  "summary": "Salesforce souhaite s’appuyer sur la technologie d’engagement en temps réel de Braze pour renforcer Marketing Cloud. Les analystes comprennent cette logique, mais l’intégration et l’éventuelle migration des clients…",
-  "source": "LeMagIT",
-  "theme": "admin"
- },
- {
-  "title": "Infrastructures IA : comment concevoir un datacenter pour l’inférence ?",
-  "url": "https://www.lemagit.fr/conseil/Infrastructures-IA-comment-concevoir-un-datacenter-pour-linference",
-  "date": "2026-10-25",
-  "summary": "L'inférence d’IA nécessite une infrastructure différente de celle utilisée pour l'entraînement. Elle ne doit pas être seulement moins puissante. Elle impose aussi des spécificités.",
-  "source": "LeMagIT",
-  "theme": "admin"
- },
- {
-  "title": "Chimeraz revendique des fuites visant trois partis français, dont celui du groupe présidentiel",
-  "url": "https://www.zataz.com/chimeraz-revendique-des-fuites-visant-trois-partis-francais/",
-  "date": "2026-10-24",
-  "summary": "Chimeraz revendique des données annoncées comme volées aux partis politiques de Renaissance, LFI et du PCF.",
-  "source": "ZATAZ",
-  "theme": "cyber"
  }
 ]
