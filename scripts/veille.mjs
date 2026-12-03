@@ -1,4 +1,5 @@
-// Veille technologique : récupère les derniers articles des flux suivis (et de Feedly si un jeton est fourni)
+// Veille technologique : récupère les articles de la semaine depuis Feedly (si FEEDLY_TOKEN est fourni),
+// sinon directement depuis les flux RSS ci-dessous (les mêmes que dans veille.opml, à importer dans Feedly),
 // et met à jour veille.json, lu par la section « Veille » du site. Aucune IA, aucune dépendance.
 // Usage : node scripts/veille.mjs          (mise à jour)
 //         node scripts/veille.mjs --test   (auto-vérification du parseur)
@@ -9,9 +10,14 @@ const FEEDS = [
   { source: 'CERT-FR', theme: 'cyber', url: 'https://www.cert.ssi.gouv.fr/feed/' },
   { source: 'Le Monde Informatique', theme: 'cyber', url: 'https://www.lemondeinformatique.fr/flux-rss/thematique/securite/rss.xml' },
   { source: 'ZATAZ', theme: 'cyber', url: 'https://www.zataz.com/feed/' },
-  { source: 'IT-Connect', theme: 'admin', url: 'https://www.it-connect.fr/feed/' },
-  { source: 'LeMagIT', theme: 'admin', url: 'https://www.lemagit.fr/rss/ContentSyndication.xml' },
+  { source: 'IT-Connect', theme: 'systeme', url: 'https://www.it-connect.fr/feed/' },
+  { source: 'LeMagIT', theme: 'systeme', url: 'https://www.lemagit.fr/rss/ContentSyndication.xml' },
+  { source: 'Le Monde Informatique', theme: 'reseau', url: 'https://www.lemondeinformatique.fr/flux-rss/thematique/reseaux/rss.xml' },
+  { source: 'IT-Connect', theme: 'reseau', url: 'https://www.it-connect.fr/cours-tutoriels/administration-reseau/feed/' },
 ];
+// Thème d'une catégorie Feedly, d'après son nom (ex. « Cybersécurité », « Infrastructure système », « Administration réseau »)
+const themeOf = label =>
+  /cyber|s[ée]cu/i.test(label) ? 'cyber' : /r[ée]seau|network/i.test(label) ? 'reseau' : /syst|infra/i.test(label) ? 'systeme' : null;
 const OUT = new URL('../veille.json', import.meta.url);
 const PER_FEED = 3;      // articles max par source et par semaine
 const KEEP = 60;         // taille de l'archive
@@ -66,21 +72,28 @@ async function fromFeed(f, since) {
     .map(a => ({ ...a, source: f.source, theme: f.theme }));
 }
 
-// Feedly (optionnel) : FEEDLY_TOKEN = jeton d'accès, FEEDLY_STREAM = id du flux (ex. user/<id>/category/global.all)
-async function fromFeedly(since) {
-  const { FEEDLY_TOKEN: token, FEEDLY_STREAM: stream } = process.env;
-  if (!token || !stream) return [];
-  const url = `https://cloud.feedly.com/v3/streams/contents?count=20&newerThan=${since.getTime()}&streamId=${encodeURIComponent(stream)}`;
-  const res = await fetch(url, { headers: { Authorization: `OAuth ${token}` }, signal: AbortSignal.timeout(20000) });
-  if (!res.ok) throw new Error(`Feedly HTTP ${res.status}`);
-  return ((await res.json()).items || []).map(i => ({
-    title: text(i.title),
-    url: i.canonicalUrl || i.alternate?.[0]?.href || '',
-    date: new Date(i.published).toISOString().slice(0, 10),
-    summary: cut(text(i.summary?.content), 220),
-    source: i.origin?.title || 'Feedly',
-    theme: 'feedly',
-  })).filter(a => a.title && a.url);
+// Feedly : lit chaque catégorie dont le nom correspond à un thème (FEEDLY_TOKEN = jeton d'accès développeur)
+async function feedly(path, token) {
+  const res = await fetch('https://cloud.feedly.com/v3/' + path, { headers: { Authorization: `OAuth ${token}` }, signal: AbortSignal.timeout(20000) });
+  if (!res.ok) throw new Error(`Feedly HTTP ${res.status}${res.status === 401 ? ' (jeton expiré ou invalide)' : ''}`);
+  return res.json();
+}
+async function fromFeedly(token, since) {
+  const cats = (await feedly('categories', token)).filter(c => themeOf(c.label));
+  if (!cats.length) throw new Error('Feedly : aucune catégorie Cybersécurité / Infrastructure système / Administration réseau');
+  const out = [];
+  for (const c of cats) {
+    const { items = [] } = await feedly(`streams/contents?count=${PER_FEED * 3}&newerThan=${since.getTime()}&streamId=${encodeURIComponent(c.id)}`, token);
+    out.push(...items.map(i => ({
+      title: text(i.title),
+      url: i.canonicalUrl || i.alternate?.[0]?.href || '',
+      date: new Date(i.published).toISOString().slice(0, 10),
+      summary: cut(text(i.summary?.content || i.content?.content), 220),
+      source: i.origin?.title || 'Feedly',
+      theme: themeOf(c.label),
+    })).filter(a => a.title && /^https?:\/\//.test(a.url)));
+  }
+  return out;
 }
 
 async function main() {
@@ -88,9 +101,16 @@ async function main() {
   let old = [];
   try { old = JSON.parse(fs.readFileSync(OUT, 'utf8')); } catch { /* premier lancement */ }
 
-  const fresh = [];
-  for (const job of [...FEEDS.map(f => () => fromFeed(f, since)), () => fromFeedly(since)]) {
-    try { fresh.push(...await job()); } catch (e) { console.warn('Flux ignoré :', e.message); }
+  let fresh = [];
+  const token = process.env.FEEDLY_TOKEN;
+  if (token) {
+    try { fresh = await fromFeedly(token, since); console.log('Source : Feedly'); }
+    catch (e) { console.warn(e.message, '→ repli sur les flux RSS'); }
+  }
+  if (!fresh.length) {
+    for (const f of FEEDS) {
+      try { fresh.push(...await fromFeed(f, since)); } catch (e) { console.warn('Flux ignoré :', f.url, e.message); }
+    }
   }
 
   const seen = new Set();
@@ -112,6 +132,7 @@ function selfTest() {
   assert.deepStrictEqual(parse(rss), [{ title: 'Faille & correctif', url: 'https://a.fr/1', date: '2026-10-19', summary: 'Un résumé' }]);
   assert.deepStrictEqual(parse(atom), [{ title: 'Titre Atom', url: 'https://b.fr/x?a=1&b=2', date: '2026-10-20', summary: 'Résumé' }]);
   assert.strictEqual(text('S&amp;eacute;curit&eacute; &lt;i&gt;r&eacute;seau&lt;/i&gt;'), 'Sécurité réseau');
+  assert.deepStrictEqual(['Cybersécurité', 'Infrastructure système', 'Administration réseau', 'Divers'].map(themeOf), ['cyber', 'systeme', 'reseau', null]);
   console.log('OK');
 }
 

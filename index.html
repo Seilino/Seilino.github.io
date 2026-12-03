@@ -180,7 +180,8 @@
   .feed li { display: grid; grid-template-columns: 130px minmax(0, 1fr); gap: 6px 24px; padding: 18px 0; border-bottom: 1px solid var(--line); }
   .feed .meta { display: grid; gap: 6px; align-content: start; font: 12px var(--f-mono); color: var(--ink-3); }
   .feed .t { justify-self: start; padding: 1px 8px; border-radius: 4px; background: var(--accent-soft); color: var(--accent); }
-  .feed .t.admin { background: #4A9C9C26; color: var(--teal); }
+  .feed .t.systeme { background: #4A9C9C26; color: var(--teal); }
+  .feed .t.reseau { background: #8AA4FF22; color: #8AA4FF; }
   .feed a { font-weight: 600; font-size: 17px; line-height: 1.35; text-decoration: none; }
   .feed a:hover { color: var(--accent); }
   .feed p { color: var(--ink-2); font-size: 15px; margin-top: 4px; }
@@ -416,15 +417,16 @@ BTS SIO option SISR · UTEC Melun
 
   <section class="sec" id="veille">
     <div class="head up"><span class="n">06.</span><h2>Veille technologique</h2></div>
-    <p class="lead up">Cybersécurité et administration systèmes et réseaux. Je suis mes sources sur <b>Feedly</b> ; les derniers articles sont ajoutés ici automatiquement chaque lundi.</p>
+    <p class="lead up">Trois thèmes suivis sur <b>Feedly</b> : cybersécurité, infrastructure système et administration réseau. Les articles de la semaine sont ajoutés ici automatiquement chaque lundi.</p>
     <div class="filters up" role="group" aria-label="Filtrer la veille">
       <button type="button" data-theme="all" aria-pressed="true">Tout</button>
       <button type="button" data-theme="cyber" aria-pressed="false">Cybersécurité</button>
-      <button type="button" data-theme="admin" aria-pressed="false">Systèmes et réseaux</button>
+      <button type="button" data-theme="systeme" aria-pressed="false">Infrastructure système</button>
+      <button type="button" data-theme="reseau" aria-pressed="false">Administration réseau</button>
     </div>
     <ul class="feed" id="feed"></ul>
     <p class="feed-note" id="feed-note">Chargement de la veille…</p>
-    <p class="feed-note">Sources : CERT-FR, Le Monde Informatique, ZATAZ, IT-Connect, LeMagIT · <a href="veille.opml" download>importer ces sources dans Feedly</a></p>
+    <p class="feed-note">Sources Feedly : CERT-FR, ZATAZ, Le Monde Informatique (sécurité, réseaux), IT-Connect, LeMagIT · <a href="veille.opml" download>importer ces sources dans Feedly</a></p>
   </section>
 
   <section class="sec" id="contact">
@@ -508,7 +510,7 @@ BTS SIO option SISR · UTEC Melun
 
     // Veille : articles lus depuis veille.json (mis à jour chaque semaine par une action GitHub)
     var feed = document.getElementById('feed'), note = document.getElementById('feed-note');
-    var THEMES = { cyber: 'Cybersécurité', admin: 'Systèmes', feedly: 'Feedly' };
+    var THEMES = { cyber: 'Cybersécurité', systeme: 'Système', reseau: 'Réseau' };
     var MONTHS = ['janv.', 'févr.', 'mars', 'avr.', 'mai', 'juin', 'juil.', 'août', 'sept.', 'oct.', 'nov.', 'déc.'];
     var articles = [];
     function esc(s) { var d = document.createElement('div'); d.textContent = s == null ? '' : s; return d.innerHTML; }

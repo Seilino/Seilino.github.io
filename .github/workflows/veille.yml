@@ -18,7 +18,6 @@ jobs:
       - run: node scripts/veille.mjs --test && node scripts/veille.mjs
         env:
           FEEDLY_TOKEN: ${{ secrets.FEEDLY_TOKEN }}
-          FEEDLY_STREAM: ${{ secrets.FEEDLY_STREAM }}
       - name: Enregistrer et republier le site
         env:
           GH_TOKEN: ${{ github.token }}

@@ -1,5 +1,149 @@
 [
  {
+  "title": "La NSA et les géants de la tech alertent sur l'avenir du chiffrement Internet",
+  "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/la-nsa-et-les-geants-de-la-tech-alertent-sur-l-avenir-du-chiffrement-internet",
+  "date": "2026-12-03",
+  "summary": "La NSA et plusieurs acteurs majeurs de la technologie américaine appellent à accélérer la migration vers des systèmes de chiffrement résistants aux ordinateurs quantiques. Cette mobilisation intervient après des…",
+  "source": "Le Monde Informatique",
+  "theme": "cyber"
+ },
+ {
+  "title": "NVIDIA : INC Ransom revendique le vol de 650 Go de données",
+  "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nvidia-inc-ransom-revendique-le-vol-de-650-go-de-donnees",
+  "date": "2026-12-03",
+  "summary": "Le groupe cybercriminel INC Ransom affirme avoir dérobé près de 650 Go de données appartenant à NVIDIA. Les informations revendiquées concerneraient notamment des documents de conception de puces, des logiciels…",
+  "source": "Le Monde Informatique",
+  "theme": "cyber"
+ },
+ {
+  "title": "Cyberattaque à la BRED : une fuite de données confirmée",
+  "url": "https://www.zataz.com/cyberattaque-a-la-bred-une-fuite-de-donnees-confirmee/",
+  "date": "2026-12-03",
+  "summary": "La BRED Banque Populaire a suspendu sa banque en ligne et certaines opérations après une fuite de données. Ses premières vérifications n’ont révélé aucune transaction frauduleuse liée à l’attaque. Aprés Binance, aprés…",
+  "source": "ZATAZ",
+  "theme": "cyber"
+ },
+ {
+  "title": "Chiffrement : alertée par des labos d’IA, la NSA demande d’accélérer le passage au post-quantique",
+  "url": "https://www.it-connect.fr/nsa-post-quantique-ia-decouvertes-chiffrement/",
+  "date": "2026-12-03",
+  "summary": "Alertée par des découvertes de labos d'IA sur le chiffrement actuel, la NSA demande d'accélérer le passage au post-quantique. Voici ce qu'il faut savoir.",
+  "source": "IT-Connect",
+  "theme": "systeme"
+ },
+ {
+  "title": "Microsoft Store : de fausses applications 2FA et IA cachaient une porte dérobée",
+  "url": "https://www.it-connect.fr/microsoft-store-fausses-applications-2fa-porte-derobee/",
+  "date": "2026-12-03",
+  "summary": "Velora Auth, Vespera Auth, 2FA Code Engine : ces applications 2FA du Microsoft Store cachaient une porte dérobée sous Windows. Voici ce qu'il faut savoir.",
+  "source": "IT-Connect",
+  "theme": "systeme"
+ },
+ {
+  "title": "L’automatisation IT s’accélère, mais quid de la gouvernance ?",
+  "url": "https://www.lemagit.fr/conseil/Lautomatisation-IT-saccelere-mais-quid-de-la-gouvernance",
+  "date": "2026-12-03",
+  "summary": "Une gouvernance efficace de l’automatisation IT concilie rapidité et contrôle, réduisant ainsi les risques et renforçant la responsabilité afin d’améliorer l’efficacité opérationnelle et de garantir la résilience de…",
+  "source": "LeMagIT",
+  "theme": "systeme"
+ },
+ {
+  "title": "Vulnérabilité dans les produits Atlassian (02 décembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1652/",
+  "date": "2026-12-02",
+  "summary": "Une vulnérabilité a été découverte dans les produits Atlassian. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+  "source": "CERT-FR",
+  "theme": "cyber"
+ },
+ {
+  "title": "Vulnérabilité dans OpenOffice (02 décembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1654/",
+  "date": "2026-12-02",
+  "summary": "Une vulnérabilité a été découverte dans OpenOffice. Elle permet à un attaquant de provoquer une atteinte à la confidentialité des données.",
+  "source": "CERT-FR",
+  "theme": "cyber"
+ },
+ {
+  "title": "Multiples vulnérabilités dans Google Chrome (02 décembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1653/",
+  "date": "2026-12-02",
+  "summary": "De multiples vulnérabilités ont été découvertes dans Google Chrome. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
+  "source": "CERT-FR",
+  "theme": "cyber"
+ },
+ {
+  "title": "Mattel visé par une revendication de cyberextorsion",
+  "url": "https://www.zataz.com/mattel-vise-par-une-revendication-de-cyberextorsion/",
+  "date": "2026-12-02",
+  "summary": "n0n revendique des données de 29 salariés de Mattel. ZATAZ retrace les annonces et analyse 317 victimes de cyberextorsion.",
+  "source": "ZATAZ",
+  "theme": "cyber"
+ },
+ {
+  "title": "BDL, la vitrine d’extorsion de Silent Ransom Group",
+  "url": "https://www.zataz.com/bld-la-vitrine-dextorsion-de-silent-ransom-group/",
+  "date": "2026-12-02",
+  "summary": "Un site diffuse des centaines de fuites de données de Silent Ransom Group. ZATAZ décrypte 142 victimes et le calcul des 85 milliards d’euros de revenus.",
+  "source": "ZATAZ",
+  "theme": "cyber"
+ },
+ {
+  "title": "Shadow à l’arrêt depuis dimanche : une attaque attribuée à des agents IA visait ses GPU",
+  "url": "https://www.it-connect.fr/shadow-pc-cyberattaque-agents-ia/",
+  "date": "2026-12-02",
+  "summary": "Shadow a coupé ses services après une cyberattaque visant ses GPU, attribuée à des agents IA. Données, retour du service : voici ce que l'on sait.",
+  "source": "IT-Connect",
+  "theme": "systeme"
+ },
+ {
+  "title": "Ransomware : n0n, cette nouvelle enseigne prolifique à qui très peu disent oui",
+  "url": "https://www.lemagit.fr/actualites/366655639/Ransomware-n0n-cette-nouvelle-enseigne-prolifique-a-tres-peu-disent-oui",
+  "date": "2026-12-02",
+  "summary": "L’enseigne de rançongiciel « n0n » est suivie depuis le mois de septembre. Depuis son apparition, elle a déjà revendiqué quelque 340 victimes, avec une pointe à rien de moins que 180 en novembre.",
+  "source": "LeMagIT",
+  "theme": "systeme"
+ },
+ {
+  "title": "Chiffrement vs IA : l’annonce d’Anthropic qui fait pschitt",
+  "url": "https://www.lemagit.fr/actualites/366655673/Chiffrement-vs-IA-lannonce-dAnthropic-qui-fait-pschitt",
+  "date": "2026-12-02",
+  "summary": "Pendant plusieurs jours, la rumeur a couru au sujet d’une annonce fracassante à venir pour la cryptographie. Que nenni, un modèle d’Anthropic a trouvé une faiblesse essentiellement théorique concernant la QPC.",
+  "source": "LeMagIT",
+  "theme": "systeme"
+ },
+ {
+  "title": "Scality et Inria créent SHAD, un benchmark pour mieux diagnostiquer les anomalies des infrastructures IT",
+  "url": "https://www.lemondeinformatique.fr/infrastructure-cloud/scality-et-inria-creent-shad-un-benchmark-pour-mieux-diagnostiquer-les-anomalies-des-infrastructures-it",
+  "date": "2026-12-02",
+  "summary": "Des chercheurs d'Inria, du CNRS, de l'ENS-PSL et de Scality publient SHAD, un benchmark pour évaluer la détection et l'explication des anomalies dans les infrastructures de stockage distribuées.",
+  "source": "Le Monde Informatique",
+  "theme": "reseau"
+ },
+ {
+  "title": "Microsoft Agent Framework : deux versions piégées sur PyPI",
+  "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-agent-framework-deux-versions-piegees-sur-pypi",
+  "date": "2026-12-01",
+  "summary": "Deux versions compromises de Microsoft Agent Framework ont été distribuées sur le registre de paquets Python PyPI. Conçues pour dérober des identifiants, elles visaient notamment les environnements cloud et les chaînes…",
+  "source": "Le Monde Informatique",
+  "theme": "cyber"
+ },
+ {
+  "title": "Free Pro décroche SecNumCloud 3.2 pour son cloud privé",
+  "url": "https://www.lemondeinformatique.fr/infrastructure-cloud/free-pro-decroche-secnumcloud-3-2-pour-son-cloud-prive",
+  "date": "2026-12-01",
+  "summary": "Free Pro annonce avoir obtenu la qualification SecNumCloud 3.2 de l'Anssi pour son offre Dedicated Secure Cloud. La filiale B2B du groupe iliad compte s'appuyer sur cette reconnaissance pour renforcer sa présence auprès…",
+  "source": "Le Monde Informatique",
+  "theme": "reseau"
+ },
+ {
+  "title": "Nvidia : des contrats chinois de 13,3 Md$ révélés",
+  "url": "https://www.lemondeinformatique.fr/infrastructure-cloud/nvidia-des-contrats-chinois-de-13-3-md-reveles",
+  "date": "2026-12-01",
+  "summary": "Des documents internes consultés par Reuters révèlent que la société singapourienne Megaspeed a enregistré 13,3 Md$ de contrats portant sur des équipements Nvidia destinés au calcul de l'IA.",
+  "source": "Le Monde Informatique",
+  "theme": "reseau"
+ },
+ {
   "title": "Bulletin d'actualité CERTFR-2026-ACT-050 (30 novembre 2026)",
   "url": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-050/",
   "date": "2026-11-30",
@@ -61,7 +205,7 @@
   "date": "2026-11-30",
   "summary": "Purgatorius, une application open source gratuite, affiche votre boîte Gmail en carte interactive pour repérer et supprimer ce qui occupe le plus de place.",
   "source": "IT-Connect",
-  "theme": "admin"
+  "theme": "systeme"
  },
  {
   "title": "Roc 0.1.0 : après huit ans de développement, ce langage fonctionnel sort sa première version",
@@ -69,7 +213,7 @@
   "date": "2026-11-30",
   "summary": "Après huit ans de développement, le langage fonctionnel Roc sort sa version 0.1.0, avec un compilateur réécrit en Zig. Voici ce qu'il faut savoir.",
   "source": "IT-Connect",
-  "theme": "admin"
+  "theme": "systeme"
  },
  {
   "title": "nvdriver : ce pilote NVIDIA open source pour Linux promet de lever les bridages logiciels",
@@ -77,7 +221,7 @@
   "date": "2026-11-30",
   "summary": "nvdriver, un pilote noyau Linux open source pour GPU NVIDIA réécrit en Rust avec l'IA, et il promet de lever les bridages logiciels imposés par NVIDIA.",
   "source": "IT-Connect",
-  "theme": "admin"
+  "theme": "systeme"
  },
  {
   "title": "Quand la cyberattaque commence dans les systèmes industriels",
@@ -85,7 +229,7 @@
   "date": "2026-11-30",
   "summary": "Un cybercriminel associé à l'enseigne de ransomware Booba Project a commencé par s'infiltrer dans le réseau de contrôle de l'eau d'une ville, avant de remonter à ses systèmes d'information.",
   "source": "LeMagIT",
-  "theme": "admin"
+  "theme": "systeme"
  },
  {
   "title": "Content Supply Chain : ce que l’IA agentique promet de changer",
@@ -93,7 +237,7 @@
   "date": "2026-11-30",
   "summary": "De la planification à la mesure, les éditeurs veulent confier à des agents une partie de la production marketing. Tour d’horizon, avant un déploiement qui n’en est qu’à ses débuts.",
   "source": "LeMagIT",
-  "theme": "admin"
+  "theme": "systeme"
  },
  {
   "title": "Comment Arquus prépare le déploiement de son ERP sur un cloud souverain",
@@ -101,7 +245,7 @@
   "date": "2026-11-30",
   "summary": "L’industriel de la défense ne pouvait pas attendre S3NS et Bleu pour lancer son projet d’ERP hébergé dans un environnement SecNumCloud. Il a retenu S/4HANA et OVHcloud, avec le soutien de Sopra Steria, entre autres. Le…",
   "source": "LeMagIT",
-  "theme": "admin"
+  "theme": "systeme"
  },
  {
   "title": "Skimming en Alsace, des cartes bancaires piégées à la pompe",
@@ -181,7 +325,7 @@
   "date": "2026-11-23",
   "summary": "Microsoft intègre VM Conversion à Windows Admin Center vMode pour migrer des VM VMware ESXi vers Hyper-V. Une préversion privée qui change l'architecture.",
   "source": "IT-Connect",
-  "theme": "admin"
+  "theme": "systeme"
  },
  {
   "title": "Microsoft Edge : avec le Lockdown Mode, Microsoft veut bloquer les attaques",
@@ -189,7 +333,7 @@
   "date": "2026-11-23",
   "summary": "Microsoft teste dans Edge Canary un Lockdown Mode qui bloque WebGL et WebGPU pour contrer les attaques ciblées. Voici ce qu'il faut savoir sur ce mode.",
   "source": "IT-Connect",
-  "theme": "admin"
+  "theme": "systeme"
  },
  {
   "title": "Black Friday GEEKOM : notre sélection d’offres sur les mini-PC, jusqu’à 30 % de réduction",
@@ -197,7 +341,7 @@
   "date": "2026-11-23",
   "summary": "GEEKOM profite du Black Friday 2026 pour proposer des offres sur sa gamme de mini PC, des modèles du quotidien jusqu'aux machines les plus performantes.",
   "source": "IT-Connect",
-  "theme": "admin"
+  "theme": "systeme"
  },
  {
   "title": "Supply Chain IA : les fuites de secrets dans les infrastructures d’inférence",
@@ -205,7 +349,7 @@
   "date": "2026-11-23",
   "summary": "L’analyse de la chaîne logistique de l’inférence IA révèle des failles structurelles et des compromissions de fournisseurs exposant les données clients. Une expérimentation de plusieurs mois en dresse une cartographie.",
   "source": "LeMagIT",
-  "theme": "admin"
+  "theme": "systeme"
  },
  {
   "title": "Ransomware : les frameworks offensifs agentiques sont entrés dans la danse",
@@ -213,7 +357,7 @@
   "date": "2026-11-23",
   "summary": "Les cybercriminels ne se contentent plus d’un usage superficiel des modèles d’IA générative : ils ont commencé à s’appuyer sur des frameworks offensifs agentiques tels qu’Artex.",
   "source": "LeMagIT",
-  "theme": "admin"
+  "theme": "systeme"
  },
  {
   "title": "DBaaS : Microsoft repeint HorizonDB aux couleurs de l’IA agentique",
@@ -221,7 +365,7 @@
   "date": "2026-11-20",
   "summary": "Microsoft profite de la disponibilité d’HorizonDB pour adapter sa distribution managée de PostgreSQL à l’IA agentique, et plus particulièrement aux usages analytiques. Selon les analystes, la DBaaS pensée pour…",
   "source": "LeMagIT",
-  "theme": "admin"
+  "theme": "systeme"
  },
  {
   "title": "Présidentielle 2027 : Numeum propose cinq mesures pour renforcer la souveraineté numérique française",
@@ -277,7 +421,7 @@
   "date": "2026-11-16",
   "summary": "Microsoft a publié des mises à jour hors bande pour corriger l'erreur 0x80041008 qui bloque l'activation de Windows via slmgr.vbs. Voici les KB à installer.",
   "source": "IT-Connect",
-  "theme": "admin"
+  "theme": "systeme"
  },
  {
   "title": "GTA 6 : comment 212 Go arrivent sur des millions de consoles sans saturer Internet ?",
@@ -285,7 +429,7 @@
   "date": "2026-11-16",
   "summary": "GTA 6 pèse jusqu'à 212 Go et sort le 19 novembre. Préchargement, CDN, clé livrée au lancement : voici comment le réseau absorbe des millions de téléchargements.",
   "source": "IT-Connect",
-  "theme": "admin"
+  "theme": "systeme"
  },
  {
   "title": "Bon plan Geekom : les meilleures offres sur les mini-PC avant même le Black Friday",
@@ -293,7 +437,7 @@
   "date": "2026-11-16",
   "summary": "Vente flash Geekom : économisez jusqu’à 200€ sur l’IT13 Max et l’A5 Pro jusqu'au 3 décembre 2026. Codes promo exclusifs et livraisons gratuites.",
   "source": "IT-Connect",
-  "theme": "admin"
+  "theme": "systeme"
  },
  {
   "title": "Test d'intrusion : ces framework agentiques détournés à des fins malveillantes",
@@ -301,7 +445,7 @@
   "date": "2026-11-16",
   "summary": "Rendu public en juillet, Artex, un framework de test d'intrusion ouvert, agentique et multi-agents, ne cesse de faire de parler de lui, ayant même fait réagir le RSSI monde de Microsoft. Mais il n'est pas seul, loin de…",
   "source": "LeMagIT",
-  "theme": "admin"
+  "theme": "systeme"
  },
  {
   "title": "La démission de Jensen Huang pourrait sonner la fin des néoclouds",
@@ -309,7 +453,7 @@
   "date": "2026-11-16",
   "summary": "Le départ surprise du patron de Nvidia, suite à un scandale d’adultère, tombe à point nommé pour stopper un système de financement circulaire qu’il avait mis en place et qui menaçait de plus en plus l’économie…",
   "source": "LeMagIT",
-  "theme": "admin"
+  "theme": "systeme"
  },
  {
   "title": "IA : Gemini 4 Hydrogen pèche (lui aussi) par gourmandise",
@@ -317,7 +461,7 @@
   "date": "2026-11-16",
   "summary": "S’il remplace avantageusement Gemini 3.8 Flash en se rapprochant de Sonnet 5.5 et GPT-6.1 Sol, Gemini 4 Hydrogen souffre d’une consommation de tokens trop gourmande. La faute à sa chaîne de pensée qui, en contrepartie,…",
   "source": "LeMagIT",
-  "theme": "admin"
+  "theme": "systeme"
  },
  {
   "title": "Stripe va masquer ses clés API secrètes le 20 novembre",
@@ -334,149 +478,5 @@
   "summary": "Un pirate informatique affirme détenir les données de plus de 21 000 assurés d’Aréas Assurances, dont leurs numéros de Sécurité sociale.",
   "source": "ZATAZ",
   "theme": "cyber"
- },
- {
-  "title": "Techfive cité dans une annonce de vente de données",
-  "url": "https://www.zataz.com/techfive-cite-dans-une-annonce-de-vente-de-donnees/",
-  "date": "2026-11-15",
-  "summary": "Un pirate informatique annonce la vente de 400 entreprises retrouvées chez chez un professionnel de l'encaissement et du paiement.",
-  "source": "ZATAZ",
-  "theme": "cyber"
- },
- {
-  "title": "Rennes va accueillir un centre international dédié à l’IA de défense",
-  "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/rennes-va-accueillir-un-centre-international-dedie",
-  "date": "2026-11-13",
-  "summary": "Prévu pour l’été 2027, l’International Center for Artificial Intelligence in Defence (ICAID) réunira plusieurs pays alliés pour travailler sur le développement, l’évaluation et l’interopérabilité des systèmes d’IA…",
-  "source": "Le Monde Informatique",
-  "theme": "cyber"
- },
- {
-  "title": "Nvidia : l’espionnage par la séduction et le social engineering",
-  "url": "https://www.zataz.com/nvidia-lespionnage-par-la-seduction-et-le-social-engineering/",
-  "date": "2026-11-09",
-  "summary": "Nvidia, espionnage chinois et social engineering : comprendre les manipulations humaines et apprendre à les contrer.",
-  "source": "ZATAZ",
-  "theme": "cyber"
- },
- {
-  "title": "Un pirate revendique le vol de millions de données d’automobilistes français",
-  "url": "https://www.zataz.com/sgs-un-pirate-revendique-259-millions-de-lignes-volees/",
-  "date": "2026-11-09",
-  "summary": "Un pirate revendique une base SGS concernant 22 millions d'automobilistes : des données voitures et clients volées ?",
-  "source": "ZATAZ",
-  "theme": "cyber"
- },
- {
-  "title": "NoName vise Free, La Poste Mobile et Danfoss",
-  "url": "https://www.zataz.com/noname-vise-free-la-poste-mobile-et-danfoss/",
-  "date": "2026-11-09",
-  "summary": "NoName vise Free, La Poste Mobile et Danfoss. ZATAZ distingue données volées, DDoS et revendications industrielles.",
-  "source": "ZATAZ",
-  "theme": "cyber"
- },
- {
-  "title": "VMware vSphere Express : Broadcom revient vers les PME avec une nouvelle offre !",
-  "url": "https://www.it-connect.fr/vmware-vsphere-express-128-coeurs-pme/",
-  "date": "2026-11-09",
-  "summary": "128 cœurs, pas un de plus : avec vSphere Express, Broadcom veut séduire à nouveau les PME, dont beaucoup lorgnent vers Proxmox. Voici ce qu'il faut savoir.",
-  "source": "IT-Connect",
-  "theme": "admin"
- },
- {
-  "title": "Bon plan : les serrures connectées WELOCK aux prix les plus bas de l’année pour le 11.11",
-  "url": "https://www.it-connect.fr/bon-plan-welock-novembre-2026-single-day/",
-  "date": "2026-11-09",
-  "summary": "Profitez du 11.11 pour équiper votre porte d’une serrure connectée WELOCK à prix réduit : déverrouillage par empreinte, code ou smartphone. Notre sélection d'offres.",
-  "source": "IT-Connect",
-  "theme": "admin"
- },
- {
-  "title": "Moins d’un PC Windows sur deux patché en 2 semaines, et c’est risqué avec l’IA !",
-  "url": "https://www.it-connect.fr/microsoft-windows-mises-a-jour-securite-patch-gap-ia/",
-  "date": "2026-11-09",
-  "summary": "Selon Microsoft, moins d'un appareil Windows sur deux en entreprise installe le patch de sécurité en deux semaines. Un délai risqué face à l'IA. Voici pourquoi.",
-  "source": "IT-Connect",
-  "theme": "admin"
- },
- {
-  "title": "Multiples vulnérabilités dans le noyau Linux de SUSE (06 novembre 2026)",
-  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1470/",
-  "date": "2026-11-06",
-  "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de SUSE. Certaines d'entre elles permettent à un attaquant de provoquer une atteinte à la confidentialité des données, une atteinte à l'intégrité des…",
-  "source": "CERT-FR",
-  "theme": "cyber"
- },
- {
-  "title": "Multiples vulnérabilités dans le noyau Linux d'Ubuntu (06 novembre 2026)",
-  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1469/",
-  "date": "2026-11-06",
-  "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux d'Ubuntu. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire, une atteinte à l'intégrité des données et un…",
-  "source": "CERT-FR",
-  "theme": "cyber"
- },
- {
-  "title": "Vulnérabilité dans les produits VMware (06 novembre 2026)",
-  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1474/",
-  "date": "2026-11-06",
-  "summary": "Une vulnérabilité a été découverte dans les produits VMware. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
-  "source": "CERT-FR",
-  "theme": "cyber"
- },
- {
-  "title": "Oui, l’IA agentique accélère le passage à Rust, mais attention aux déconvenues",
-  "url": "https://www.lemagit.fr/actualites/366653933/Oui-lIA-agentique-accelere-le-passage-a-Rust-mais-attention-aux-deconvenues",
-  "date": "2026-11-06",
-  "summary": "Grâce à son mécanisme de sécurité de la mémoire et ses performances, Rust gagne en popularité pour la modernisation de back-end. Sa courbe d’apprentissage abrupte en a d’abord fait le langage des fournisseurs. L’IA…",
-  "source": "LeMagIT",
-  "theme": "admin"
- },
- {
-  "title": "Il n’y a pas un métier de RSSI, mais des métiers : regard de cinq secteurs économiques",
-  "url": "https://www.lemagit.fr/conseil/Il-ny-a-pas-un-metier-de-RSSI-mais-des-metiers-regard-de-cinq-secteurs-economiques",
-  "date": "2026-11-06",
-  "summary": "Un seul titre, des fonctions multiples : les RSSI de Fastly, SolarWinds, DeVry et d’autres organisations expliquent comment leurs secteurs respectifs façonnent leurs responsabilités et leurs priorités.",
-  "source": "LeMagIT",
-  "theme": "admin"
- },
- {
-  "title": "Navigateur d’entreprise sécurisé ou extensions de sécurité : comment choisir",
-  "url": "https://www.lemagit.fr/conseil/Navigateur-dentreprise-securise-ou-extensions-de-securite-comment-choisir",
-  "date": "2026-11-06",
-  "summary": "Les acteurs malveillants ciblent et exploitent depuis longtemps les vulnérabilités des navigateurs. La généralisation de l’IA accroît ce risque et oblige les RSSI à réexaminer leurs options en matière de sécurité du…",
-  "source": "LeMagIT",
-  "theme": "admin"
- },
- {
-  "title": "Binance victime d'un vol de cryptomonnaies de 6,3 Md$",
-  "url": "https://www.lemondeinformatique.fr/actualites/lire-binance-victime-d-un-vol-de-cryptomonnaies-de-6-3-md$-100895.html",
-  "date": "2026-11-02",
-  "summary": "Le secteur des cryptomonnaies fait face à l'une des plus importantes crises de sécurité de son histoire. Binance, l'une des principales (...)",
-  "source": "Le Monde Informatique",
-  "theme": "cyber"
- },
- {
-  "title": "Cloud & Cyber Security Expo Paris 2026 : les grands enjeux cyber au cœur du programme",
-  "url": "https://www.it-connect.fr/cloud-cyber-security-expo-paris-2026-programme/",
-  "date": "2026-11-02",
-  "summary": "IA, gestion des incidents, NIS2, CRA et géopolitique : découvrez les thèmes des conférences de Cloud & Cyber Security Expo Paris, les 18 et 19 novembre 2026.",
-  "source": "IT-Connect",
-  "theme": "admin"
- },
- {
-  "title": "CVE-2026-98432 : la faille critique du noyau Linux qui peut offrir un accès root à distance",
-  "url": "https://www.it-connect.fr/cve-2026-98432-faille-noyau-linux-tcp-root-distance/",
-  "date": "2026-11-02",
-  "summary": "Une nouvelle faille critique dans le noyau Linux (CVE-2026-98432) : RHEL, Debian, SUSE et Proxmox sont patchés, pas Ubuntu. Quel noyau installer ?",
-  "source": "IT-Connect",
-  "theme": "admin"
- },
- {
-  "title": "Steam : des failles permettaient d’exécuter du code à distance sur un PC, sans aucun clic",
-  "url": "https://www.it-connect.fr/steam-rce-zero-click-elevation-privileges-atredis/",
-  "date": "2026-11-02",
-  "summary": "Un chercheur a découvert dans Steam une faille RCE zero-click entre PC liés au même compte, et quatre élévations de privilèges SYSTEM sous Windows.",
-  "source": "IT-Connect",
-  "theme": "admin"
  }
 ]
